@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Инструктори - Автошкола</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body style="overflow-x: hidden; width: 100%;">
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light border-bottom box-shadow mb-3">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-car-side"></i> Автошкола
+                </a>
+                <button class="navbar-toggler" type="button" onclick="toggleNav()">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between" id="navbarContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="dashboard.html"><i class="fas fa-home"></i> <span>Табло</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="sessions.html"><i class="fas fa-calendar-alt"></i> <span>Часове</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="students.html"><i class="fas fa-users"></i> <span>Курсисти</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="instructors.html"><i class="fas fa-chalkboard-teacher"></i> <span>Инструктори</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="progress.html"><i class="fas fa-chart-line"></i> <span>Прогрес</span></a></li>
+                    </ul>
+                    <ul class="navbar-nav">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle user-dropdown-toggle" href="#" onclick="toggleDropdown(event)">
+                                <i class="fas fa-user-circle"></i> <span class="user-greeting">Здравей, Админ!</span>
+                            </a>
+                            <ul class="user-dropdown-menu" id="userDropdown">
+                                <li class="dropdown-header"><div class="dropdown-user-info"><strong>Администратор</strong><small>admin@avtoshkola.bg</small></div></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="profile.html"><i class="fas fa-user"></i> Моят профил</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="index.html"><i class="fas fa-sign-out-alt"></i> Изход</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main role="main">
+        <section class="page-header-modern">
+            <div class="container">
+                <h1 class="page-title">Инструктори</h1>
+                <p class="page-subtitle">Нашият екип от професионалисти</p>
+            </div>
+        </section>
+
+        <section class="instructors-section">
+            <div class="container-instructors">
+                <div class="instructors-grid">
+                    <!-- Instructor 1 -->
+                    <div class="instructor-card">
+                        <div class="instructor-header">
+                            <div class="instructor-avatar">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="instructor-info">
+                                <h3>Георги Димитров</h3>
+                                <span class="badge bg-success">Активен</span>
+                            </div>
+                        </div>
+                        <div class="instructor-body">
+                            <div class="instructor-detail"><i class="fas fa-id-card"></i><span>Лиценз: INS-001</span></div>
+                            <div class="instructor-detail"><i class="fas fa-envelope"></i><span>g.dimitrov@avtoshkola.bg</span></div>
+                            <div class="instructor-detail"><i class="fas fa-phone"></i><span>+359 888 111 222</span></div>
+                            <div class="instructor-detail"><i class="fas fa-calendar"></i><span>От: 15.01.2020</span></div>
+                        </div>
+                        <div class="instructor-stats">
+                            <div class="stat-box"><span class="stat-num">12</span><span class="stat-lbl">Курсисти</span></div>
+                            <div class="stat-box"><span class="stat-num">156</span><span class="stat-lbl">Часа</span></div>
+                            <div class="stat-box"><span class="stat-num">98%</span><span class="stat-lbl">Успех</span></div>
+                        </div>
+                        <div class="instructor-footer">
+                            <a href="#" class="btn-modern btn-primary-modern btn-sm"><i class="fas fa-eye"></i> Детайли</a>
+                        </div>
+                    </div>
+
+                    <!-- Instructor 2 -->
+                    <div class="instructor-card">
+                        <div class="instructor-header">
+                            <div class="instructor-avatar">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="instructor-info">
+                                <h3>Петър Стоянов</h3>
+                                <span class="badge bg-success">Активен</span>
+                            </div>
+                        </div>
+                        <div class="instructor-body">
+                            <div class="instructor-detail"><i class="fas fa-id-card"></i><span>Лиценз: INS-002</span></div>
+                            <div class="instructor-detail"><i class="fas fa-envelope"></i><span>p.stoyanov@avtoshkola.bg</span></div>
+                            <div class="instructor-detail"><i class="fas fa-phone"></i><span>+359 888 222 333</span></div>
+                            <div class="instructor-detail"><i class="fas fa-calendar"></i><span>От: 20.03.2019</span></div>
+                        </div>
+                        <div class="instructor-stats">
+                            <div class="stat-box"><span class="stat-num">15</span><span class="stat-lbl">Курсисти</span></div>
+                            <div class="stat-box"><span class="stat-num">210</span><span class="stat-lbl">Часа</span></div>
+                            <div class="stat-box"><span class="stat-num">95%</span><span class="stat-lbl">Успех</span></div>
+                        </div>
+                        <div class="instructor-footer">
+                            <a href="#" class="btn-modern btn-primary-modern btn-sm"><i class="fas fa-eye"></i> Детайли</a>
+                        </div>
+                    </div>
+
+                    <!-- Instructor 3 -->
+                    <div class="instructor-card">
+                        <div class="instructor-header">
+                            <div class="instructor-avatar">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="instructor-info">
+                                <h3>Димитър Колев</h3>
+                                <span class="badge bg-success">Активен</span>
+                            </div>
+                        </div>
+                        <div class="instructor-body">
+                            <div class="instructor-detail"><i class="fas fa-id-card"></i><span>Лиценз: INS-003</span></div>
+                            <div class="instructor-detail"><i class="fas fa-envelope"></i><span>d.kolev@avtoshkola.bg</span></div>
+                            <div class="instructor-detail"><i class="fas fa-phone"></i><span>+359 888 333 444</span></div>
+                            <div class="instructor-detail"><i class="fas fa-calendar"></i><span>От: 10.06.2021</span></div>
+                        </div>
+                        <div class="instructor-stats">
+                            <div class="stat-box"><span class="stat-num">8</span><span class="stat-lbl">Курсисти</span></div>
+                            <div class="stat-box"><span class="stat-num">89</span><span class="stat-lbl">Часа</span></div>
+                            <div class="stat-box"><span class="stat-num">92%</span><span class="stat-lbl">Успех</span></div>
+                        </div>
+                        <div class="instructor-footer">
+                            <a href="#" class="btn-modern btn-primary-modern btn-sm"><i class="fas fa-eye"></i> Детайли</a>
+                        </div>
+                    </div>
+
+                    <!-- Instructor 4 -->
+                    <div class="instructor-card">
+                        <div class="instructor-header">
+                            <div class="instructor-avatar">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="instructor-info">
+                                <h3>Николай Тодоров</h3>
+                                <span class="badge bg-success">Активен</span>
+                            </div>
+                        </div>
+                        <div class="instructor-body">
+                            <div class="instructor-detail"><i class="fas fa-id-card"></i><span>Лиценз: INS-004</span></div>
+                            <div class="instructor-detail"><i class="fas fa-envelope"></i><span>n.todorov@avtoshkola.bg</span></div>
+                            <div class="instructor-detail"><i class="fas fa-phone"></i><span>+359 888 444 555</span></div>
+                            <div class="instructor-detail"><i class="fas fa-calendar"></i><span>От: 05.09.2022</span></div>
+                        </div>
+                        <div class="instructor-stats">
+                            <div class="stat-box"><span class="stat-num">10</span><span class="stat-lbl">Курсисти</span></div>
+                            <div class="stat-box"><span class="stat-num">120</span><span class="stat-lbl">Часа</span></div>
+                            <div class="stat-box"><span class="stat-num">94%</span><span class="stat-lbl">Успех</span></div>
+                        </div>
+                        <div class="instructor-footer">
+                            <a href="#" class="btn-modern btn-primary-modern btn-sm"><i class="fas fa-eye"></i> Детайли</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            <div class="row" style="display: flex; justify-content: space-between; align-items: center;">
+                <div style="flex: 1;">&copy; 2025 - Автошкола</div>
+                <div style="flex: 1; text-align: right;"><a href="privacy.html">Политика за поверителност</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <style>
+    .container-instructors { max-width: 1400px; margin: 0 auto; padding: 2rem; }
+    .instructors-section { padding: 2rem; background: var(--gray-lighter); }
+    .instructors-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 2rem; }
+    .instructor-card { background: white; border-radius: 20px; box-shadow: var(--shadow); overflow: hidden; transition: transform 0.3s ease; }
+    .instructor-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+    .instructor-header { background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: white; padding: 1.5rem; display: flex; align-items: center; gap: 1rem; }
+    .instructor-avatar { width: 60px; height: 60px; background: rgba(255,255,255,0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; }
+    .instructor-info h3 { margin: 0 0 0.5rem 0; font-size: 1.25rem; font-weight: 700; }
+    .instructor-info .badge { background: rgba(255,255,255,0.2); padding: 0.35rem 0.75rem; border-radius: 6px; font-size: 0.75rem; }
+    .instructor-body { padding: 1.5rem; }
+    .instructor-detail { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem; color: var(--gray); font-size: 0.9rem; }
+    .instructor-detail i { color: var(--primary); width: 20px; }
+    .instructor-stats { display: flex; justify-content: space-around; padding: 1rem; background: var(--gray-lighter); border-top: 1px solid var(--gray-light); }
+    .stat-box { text-align: center; }
+    .stat-num { display: block; font-size: 1.5rem; font-weight: 700; color: var(--primary); }
+    .stat-lbl { font-size: 0.75rem; color: var(--gray); }
+    .instructor-footer { padding: 1rem 1.5rem; display: flex; justify-content: center; }
+    .btn-sm { padding: 0.5rem 1rem !important; font-size: 0.875rem !important; }
+    @media (max-width: 768px) { .container-instructors { padding: 1rem; } .instructors-grid { grid-template-columns: 1fr; } }
+    </style>
+</body>
+</html>

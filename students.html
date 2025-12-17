@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Курсисти - Автошкола</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body style="overflow-x: hidden; width: 100%;">
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light border-bottom box-shadow mb-3">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-car-side"></i> Автошкола
+                </a>
+                <button class="navbar-toggler" type="button" onclick="toggleNav()">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between" id="navbarContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="dashboard.html">
+                                <i class="fas fa-home"></i> <span>Табло</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="sessions.html">
+                                <i class="fas fa-calendar-alt"></i> <span>Часове</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="students.html">
+                                <i class="fas fa-users"></i> <span>Курсисти</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="instructors.html">
+                                <i class="fas fa-chalkboard-teacher"></i> <span>Инструктори</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="progress.html">
+                                <i class="fas fa-chart-line"></i> <span>Прогрес</span>
+                            </a>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle user-dropdown-toggle" href="#" onclick="toggleDropdown(event)">
+                                <i class="fas fa-user-circle"></i> 
+                                <span class="user-greeting">Здравей, Админ!</span>
+                            </a>
+                            <ul class="user-dropdown-menu" id="userDropdown">
+                                <li class="dropdown-header">
+                                    <div class="dropdown-user-info">
+                                        <strong>Администратор</strong>
+                                        <small>admin@avtoshkola.bg</small>
+                                    </div>
+                                </li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li>
+                                    <a class="dropdown-item" href="profile.html">
+                                        <i class="fas fa-user"></i> Моят профил
+                                    </a>
+                                </li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li>
+                                    <a class="dropdown-item" href="index.html">
+                                        <i class="fas fa-sign-out-alt"></i> Изход
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main role="main">
+        <section class="page-header-modern">
+            <div class="container">
+                <h1 class="page-title">Курсисти</h1>
+                <p class="page-subtitle">Управление на курсистите</p>
+            </div>
+        </section>
+
+        <section class="students-section">
+            <div class="container-students">
+                <div class="section-actions">
+                    <button class="btn-modern btn-primary-modern" onclick="alert('В статичния сайт това е демонстрация')">
+                        <i class="fas fa-plus"></i>
+                        <span>Нов курсист</span>
+                    </button>
+                </div>
+
+                <div class="students-grid">
+                    <!-- Student 1 -->
+                    <div class="student-card">
+                        <div class="student-header">
+                            <div class="student-avatar">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="student-info">
+                                <h3>Иван Петров</h3>
+                                <span class="badge bg-primary">Категория B</span>
+                            </div>
+                        </div>
+                        <div class="student-body">
+                            <div class="student-detail">
+                                <i class="fas fa-envelope"></i>
+                                <span>ivan.petrov@email.com</span>
+                            </div>
+                            <div class="student-detail">
+                                <i class="fas fa-phone"></i>
+                                <span>+359 888 123 456</span>
+                            </div>
+                            <div class="student-detail">
+                                <i class="fas fa-user-tie"></i>
+                                <span>Инструктор: Георги Димитров</span>
+                            </div>
+                        </div>
+                        <div class="student-stats">
+                            <div class="stat-item">
+                                <div class="stat-icon-sm bg-info">
+                                    <i class="fas fa-book"></i>
+                                </div>
+                                <div class="stat-content-sm">
+                                    <span class="stat-number-sm">32</span>
+                                    <span class="stat-label-sm">ч. теория</span>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-icon-sm bg-success">
+                                    <i class="fas fa-car"></i>
+                                </div>
+                                <div class="stat-content-sm">
+                                    <span class="stat-number-sm">24</span>
+                                    <span class="stat-label-sm">ч. практика</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="student-footer">
+                            <a href="student-details.html" class="btn-modern btn-primary-modern btn-sm">
+                                <i class="fas fa-eye"></i> Детайли
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Student 2 -->
+                    <div class="student-card">
+                        <div class="student-header">
+                            <div class="student-avatar">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="student-info">
+                                <h3>Мария Иванова</h3>
+                                <span class="badge bg-primary">Категория B</span>
+                            </div>
+                        </div>
+                        <div class="student-body">
+                            <div class="student-detail">
+                                <i class="fas fa-envelope"></i>
+                                <span>maria.ivanova@email.com</span>
+                            </div>
+                            <div class="student-detail">
+                                <i class="fas fa-phone"></i>
+                                <span>+359 899 234 567</span>
+                            </div>
+                            <div class="student-detail">
+                                <i class="fas fa-user-tie"></i>
+                                <span>Инструктор: Петър Стоянов</span>
+                            </div>
+                        </div>
+                        <div class="student-stats">
+                            <div class="stat-item">
+                                <div class="stat-icon-sm bg-info">
+                                    <i class="fas fa-book"></i>
+                                </div>
+                                <div class="stat-content-sm">
+                                    <span class="stat-number-sm">40</span>
+                                    <span class="stat-label-sm">ч. теория</span>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-icon-sm bg-success">
+                                    <i class="fas fa-car"></i>
+                                </div>
+                                <div class="stat-content-sm">
+                                    <span class="stat-number-sm">28</span>
+                                    <span class="stat-label-sm">ч. практика</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="student-footer">
+                            <a href="student-details.html" class="btn-modern btn-primary-modern btn-sm">
+                                <i class="fas fa-eye"></i> Детайли
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Student 3 -->
+                    <div class="student-card">
+                        <div class="student-header">
+                            <div class="student-avatar">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="student-info">
+                                <h3>Георги Николов</h3>
+                                <span class="badge" style="background: #10b981; color: white;">Категория C</span>
+                            </div>
+                        </div>
+                        <div class="student-body">
+                            <div class="student-detail">
+                                <i class="fas fa-envelope"></i>
+                                <span>georgi.nikolov@email.com</span>
+                            </div>
+                            <div class="student-detail">
+                                <i class="fas fa-phone"></i>
+                                <span>+359 877 345 678</span>
+                            </div>
+                            <div class="student-detail">
+                                <i class="fas fa-user-tie"></i>
+                                <span>Инструктор: Димитър Колев</span>
+                            </div>
+                        </div>
+                        <div class="student-stats">
+                            <div class="stat-item">
+                                <div class="stat-icon-sm bg-info">
+                                    <i class="fas fa-book"></i>
+                                </div>
+                                <div class="stat-content-sm">
+                                    <span class="stat-number-sm">20</span>
+                                    <span class="stat-label-sm">ч. теория</span>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-icon-sm bg-success">
+                                    <i class="fas fa-car"></i>
+                                </div>
+                                <div class="stat-content-sm">
+                                    <span class="stat-number-sm">15</span>
+                                    <span class="stat-label-sm">ч. практика</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="student-footer">
+                            <a href="student-details.html" class="btn-modern btn-primary-modern btn-sm">
+                                <i class="fas fa-eye"></i> Детайли
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Student 4 -->
+                    <div class="student-card">
+                        <div class="student-header">
+                            <div class="student-avatar">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="student-info">
+                                <h3>Петя Георгиева</h3>
+                                <span class="badge bg-primary">Категория B</span>
+                            </div>
+                        </div>
+                        <div class="student-body">
+                            <div class="student-detail">
+                                <i class="fas fa-envelope"></i>
+                                <span>petya.georgieva@email.com</span>
+                            </div>
+                            <div class="student-detail">
+                                <i class="fas fa-phone"></i>
+                                <span>+359 888 456 789</span>
+                            </div>
+                            <div class="student-detail">
+                                <i class="fas fa-user-tie"></i>
+                                <span>Инструктор: Георги Димитров</span>
+                            </div>
+                        </div>
+                        <div class="student-stats">
+                            <div class="stat-item">
+                                <div class="stat-icon-sm bg-info">
+                                    <i class="fas fa-book"></i>
+                                </div>
+                                <div class="stat-content-sm">
+                                    <span class="stat-number-sm">38</span>
+                                    <span class="stat-label-sm">ч. теория</span>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-icon-sm bg-success">
+                                    <i class="fas fa-car"></i>
+                                </div>
+                                <div class="stat-content-sm">
+                                    <span class="stat-number-sm">22</span>
+                                    <span class="stat-label-sm">ч. практика</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="student-footer">
+                            <a href="student-details.html" class="btn-modern btn-primary-modern btn-sm">
+                                <i class="fas fa-eye"></i> Детайли
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Student 5 -->
+                    <div class="student-card">
+                        <div class="student-header">
+                            <div class="student-avatar">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="student-info">
+                                <h3>Стефан Маринов</h3>
+                                <span class="badge" style="background: #8b5cf6; color: white;">Категория A</span>
+                            </div>
+                        </div>
+                        <div class="student-body">
+                            <div class="student-detail">
+                                <i class="fas fa-envelope"></i>
+                                <span>stefan.marinov@email.com</span>
+                            </div>
+                            <div class="student-detail">
+                                <i class="fas fa-phone"></i>
+                                <span>+359 899 567 890</span>
+                            </div>
+                            <div class="student-detail">
+                                <i class="fas fa-user-tie"></i>
+                                <span>Инструктор: Николай Тодоров</span>
+                            </div>
+                        </div>
+                        <div class="student-stats">
+                            <div class="stat-item">
+                                <div class="stat-icon-sm bg-info">
+                                    <i class="fas fa-book"></i>
+                                </div>
+                                <div class="stat-content-sm">
+                                    <span class="stat-number-sm">30</span>
+                                    <span class="stat-label-sm">ч. теория</span>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-icon-sm bg-success">
+                                    <i class="fas fa-car"></i>
+                                </div>
+                                <div class="stat-content-sm">
+                                    <span class="stat-number-sm">18</span>
+                                    <span class="stat-label-sm">ч. практика</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="student-footer">
+                            <a href="student-details.html" class="btn-modern btn-primary-modern btn-sm">
+                                <i class="fas fa-eye"></i> Детайли
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Student 6 -->
+                    <div class="student-card">
+                        <div class="student-header">
+                            <div class="student-avatar">
+                                <i class="fas fa-user-graduate"></i>
+                            </div>
+                            <div class="student-info">
+                                <h3>Елена Димитрова</h3>
+                                <span class="badge bg-primary">Категория B</span>
+                            </div>
+                        </div>
+                        <div class="student-body">
+                            <div class="student-detail">
+                                <i class="fas fa-envelope"></i>
+                                <span>elena.dimitrova@email.com</span>
+                            </div>
+                            <div class="student-detail">
+                                <i class="fas fa-phone"></i>
+                                <span>+359 877 678 901</span>
+                            </div>
+                            <div class="student-detail">
+                                <i class="fas fa-user-tie"></i>
+                                <span>Инструктор: Петър Стоянов</span>
+                            </div>
+                        </div>
+                        <div class="student-stats">
+                            <div class="stat-item">
+                                <div class="stat-icon-sm bg-info">
+                                    <i class="fas fa-book"></i>
+                                </div>
+                                <div class="stat-content-sm">
+                                    <span class="stat-number-sm">40</span>
+                                    <span class="stat-label-sm">ч. теория</span>
+                                </div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-icon-sm bg-success">
+                                    <i class="fas fa-car"></i>
+                                </div>
+                                <div class="stat-content-sm">
+                                    <span class="stat-number-sm">30</span>
+                                    <span class="stat-label-sm">ч. практика</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="student-footer">
+                            <a href="student-details.html" class="btn-modern btn-primary-modern btn-sm">
+                                <i class="fas fa-eye"></i> Детайли
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            <div class="row" style="display: flex; justify-content: space-between; align-items: center;">
+                <div style="flex: 1;">
+                    &copy; 2025 - Автошкола - Управление на автошкола
+                </div>
+                <div style="flex: 1; text-align: right;">
+                    <a href="privacy.html">Политика за поверителност</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <style>
+    .container-students {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 2rem;
+    }
+
+    .students-section {
+        padding: 2rem;
+        background: var(--gray-lighter);
+    }
+
+    .section-actions {
+        margin-bottom: 2rem;
+    }
+
+    .students-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+        gap: 2rem;
+    }
+
+    .student-card {
+        background: white;
+        border-radius: 20px;
+        box-shadow: var(--shadow);
+        overflow: hidden;
+        transition: transform 0.3s ease;
+    }
+
+    .student-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-lg);
+    }
+
+    .student-header {
+        background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+        color: white;
+        padding: 1.5rem;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .student-avatar {
+        width: 60px;
+        height: 60px;
+        background: rgba(255, 255, 255, 0.2);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.5rem;
+        flex-shrink: 0;
+    }
+
+    .student-info h3 {
+        margin: 0 0 0.5rem 0;
+        font-size: 1.25rem;
+        font-weight: 700;
+    }
+
+    .student-info .badge {
+        background: rgba(255, 255, 255, 0.2);
+        padding: 0.35rem 0.75rem;
+        border-radius: 6px;
+        font-size: 0.75rem;
+    }
+
+    .student-body {
+        padding: 1.5rem;
+    }
+
+    .student-detail {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        margin-bottom: 0.75rem;
+        color: var(--gray);
+        font-size: 0.9rem;
+    }
+
+    .student-detail i {
+        color: var(--primary);
+        width: 20px;
+    }
+
+    .student-stats {
+        display: flex;
+        justify-content: space-around;
+        padding: 1rem 1.5rem;
+        background: var(--gray-lighter);
+        border-top: 1px solid var(--gray-light);
+        border-bottom: 1px solid var(--gray-light);
+    }
+
+    .stat-item {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .stat-icon-sm {
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 1rem;
+    }
+
+    .stat-icon-sm.bg-info {
+        background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    }
+
+    .stat-icon-sm.bg-success {
+        background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    }
+
+    .stat-content-sm {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .stat-number-sm {
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--dark);
+        line-height: 1;
+    }
+
+    .stat-label-sm {
+        font-size: 0.75rem;
+        color: var(--gray);
+    }
+
+    .student-footer {
+        padding: 1rem 1.5rem;
+        display: flex;
+        gap: 0.5rem;
+        justify-content: center;
+    }
+
+    .btn-sm {
+        padding: 0.5rem 1rem !important;
+        font-size: 0.875rem !important;
+    }
+
+    @media (max-width: 768px) {
+        .container-students {
+            padding: 1rem;
+        }
+        
+        .students-section {
+            padding: 1rem;
+        }
+        
+        .students-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+    </style>
+</body>
+</html>

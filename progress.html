@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Прогрес - Автошкола</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body style="overflow-x: hidden; width: 100%;">
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light border-bottom box-shadow mb-3">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><i class="fas fa-car-side"></i> Автошкола</a>
+                <button class="navbar-toggler" type="button" onclick="toggleNav()"><span class="navbar-toggler-icon"></span></button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between" id="navbarContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="dashboard.html"><i class="fas fa-home"></i> <span>Табло</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="sessions.html"><i class="fas fa-calendar-alt"></i> <span>Часове</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="students.html"><i class="fas fa-users"></i> <span>Курсисти</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="instructors.html"><i class="fas fa-chalkboard-teacher"></i> <span>Инструктори</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="progress.html"><i class="fas fa-chart-line"></i> <span>Прогрес</span></a></li>
+                    </ul>
+                    <ul class="navbar-nav">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle user-dropdown-toggle" href="#" onclick="toggleDropdown(event)">
+                                <i class="fas fa-user-circle"></i> <span class="user-greeting">Здравей, Админ!</span>
+                            </a>
+                            <ul class="user-dropdown-menu" id="userDropdown">
+                                <li class="dropdown-header"><div class="dropdown-user-info"><strong>Администратор</strong><small>admin@avtoshkola.bg</small></div></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="profile.html"><i class="fas fa-user"></i> Моят профил</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="index.html"><i class="fas fa-sign-out-alt"></i> Изход</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main role="main">
+        <section class="page-header-modern">
+            <div class="container">
+                <h1 class="page-title">Прогрес на фирмата</h1>
+                <p class="page-subtitle">Обща статистика и аналитика</p>
+            </div>
+        </section>
+
+        <section class="progress-section">
+            <div class="container-progress">
+                <div class="progress-grid">
+                    <div class="progress-card">
+                        <div class="progress-icon bg-primary"><i class="fas fa-users"></i></div>
+                        <div class="progress-content">
+                            <h3>Общо курсисти</h3>
+                            <div class="progress-number">45</div>
+                            <p class="progress-label">38 активни</p>
+                        </div>
+                    </div>
+                    <div class="progress-card">
+                        <div class="progress-icon bg-info"><i class="fas fa-chalkboard-teacher"></i></div>
+                        <div class="progress-content">
+                            <h3>Общо инструктори</h3>
+                            <div class="progress-number">8</div>
+                            <p class="progress-label">всички активни</p>
+                        </div>
+                    </div>
+                    <div class="progress-card">
+                        <div class="progress-icon bg-success"><i class="fas fa-calendar-check"></i></div>
+                        <div class="progress-content">
+                            <h3>Завършени часове</h3>
+                            <div class="progress-number">156 / 180</div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill bg-success" style="width: 87%"></div>
+                            </div>
+                            <p class="progress-label">87% завършени</p>
+                        </div>
+                    </div>
+                    <div class="progress-card">
+                        <div class="progress-icon bg-warning"><i class="fas fa-calendar-alt"></i></div>
+                        <div class="progress-content">
+                            <h3>Планирани часове</h3>
+                            <div class="progress-number">24</div>
+                            <p class="progress-label">предстоящи</p>
+                        </div>
+                    </div>
+                    <div class="progress-card">
+                        <div class="progress-icon bg-danger"><i class="fas fa-calendar-times"></i></div>
+                        <div class="progress-content">
+                            <h3>Отменени часове</h3>
+                            <div class="progress-number">8</div>
+                            <p class="progress-label">този месец</p>
+                        </div>
+                    </div>
+                    <div class="progress-card">
+                        <div class="progress-icon bg-secondary"><i class="fas fa-dollar-sign"></i></div>
+                        <div class="progress-content">
+                            <h3>Общ приход</h3>
+                            <div class="progress-number">12,450 лв.</div>
+                            <p class="progress-label">от завършени часове</p>
+                        </div>
+                    </div>
+                    <div class="progress-card">
+                        <div class="progress-icon bg-primary"><i class="fas fa-book"></i></div>
+                        <div class="progress-content">
+                            <h3>Теоретични часове</h3>
+                            <div class="progress-number">520</div>
+                            <p class="progress-label">общо завършени</p>
+                        </div>
+                    </div>
+                    <div class="progress-card">
+                        <div class="progress-icon bg-success"><i class="fas fa-car"></i></div>
+                        <div class="progress-content">
+                            <h3>Практически часове</h3>
+                            <div class="progress-number">680</div>
+                            <p class="progress-label">общо завършени</p>
+                        </div>
+                    </div>
+                    <div class="progress-card">
+                        <div class="progress-icon bg-info"><i class="fas fa-calendar-day"></i></div>
+                        <div class="progress-content">
+                            <h3>Часове този месец</h3>
+                            <div class="progress-number">48</div>
+                            <p class="progress-label">за декември</p>
+                        </div>
+                    </div>
+                    <div class="progress-card">
+                        <div class="progress-icon bg-warning"><i class="fas fa-money-bill-wave"></i></div>
+                        <div class="progress-content">
+                            <h3>Приход този месец</h3>
+                            <div class="progress-number">3,240 лв.</div>
+                            <p class="progress-label">за декември</p>
+                        </div>
+                    </div>
+                    <div class="progress-card">
+                        <div class="progress-icon bg-success"><i class="fas fa-user-check"></i></div>
+                        <div class="progress-content">
+                            <h3>Курсисти с инструктор</h3>
+                            <div class="progress-number">42 / 45</div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill bg-success" style="width: 93%"></div>
+                            </div>
+                            <p class="progress-label">93% назначени</p>
+                        </div>
+                    </div>
+                    <div class="progress-card">
+                        <div class="progress-icon bg-info"><i class="fas fa-chart-bar"></i></div>
+                        <div class="progress-content">
+                            <h3>Средно часове на курсист</h3>
+                            <div class="progress-number">26.7</div>
+                            <p class="progress-label">средно часове</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Charts Section -->
+                <div class="charts-section">
+                    <div class="chart-card">
+                        <h2><i class="fas fa-chart-pie"></i> Разпределение на часовете</h2>
+                        <div class="chart-bars">
+                            <div class="chart-item">
+                                <div class="chart-label"><span class="chart-color bg-success"></span><span>Завършени</span></div>
+                                <div class="chart-bar"><div class="chart-fill bg-success-bar" style="width: 87%"></div></div>
+                                <span class="chart-value">156</span>
+                            </div>
+                            <div class="chart-item">
+                                <div class="chart-label"><span class="chart-color bg-primary"></span><span>Планирани</span></div>
+                                <div class="chart-bar"><div class="chart-fill bg-primary-bar" style="width: 13%"></div></div>
+                                <span class="chart-value">24</span>
+                            </div>
+                            <div class="chart-item">
+                                <div class="chart-label"><span class="chart-color bg-secondary"></span><span>Отменени</span></div>
+                                <div class="chart-bar"><div class="chart-fill bg-secondary-bar" style="width: 4%"></div></div>
+                                <span class="chart-value">8</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chart-card">
+                        <h2><i class="fas fa-chart-bar"></i> Теория vs Практика</h2>
+                        <div class="chart-bars">
+                            <div class="chart-item">
+                                <div class="chart-label"><span class="chart-color bg-info"></span><span>Теория</span></div>
+                                <div class="chart-bar"><div class="chart-fill bg-info-bar" style="width: 43%"></div></div>
+                                <span class="chart-value">520 ч.</span>
+                            </div>
+                            <div class="chart-item">
+                                <div class="chart-label"><span class="chart-color bg-success"></span><span>Практика</span></div>
+                                <div class="chart-bar"><div class="chart-fill bg-success-bar" style="width: 57%"></div></div>
+                                <span class="chart-value">680 ч.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            <div class="row" style="display: flex; justify-content: space-between; align-items: center;">
+                <div style="flex: 1;">&copy; 2025 - Автошкола</div>
+                <div style="flex: 1; text-align: right;"><a href="privacy.html">Политика за поверителност</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <style>
+    .container-progress { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+    .progress-section { padding: 2rem; background: var(--gray-lighter); }
+    .progress-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-bottom: 3rem; }
+    .progress-card { background: white; border-radius: 20px; padding: 2rem; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 1.5rem; transition: transform 0.3s ease; }
+    .progress-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+    .progress-icon { width: 70px; height: 70px; border-radius: 16px; display: flex; align-items: center; justify-content: center; color: white; font-size: 1.75rem; align-self: flex-start; }
+    .progress-icon.bg-primary { background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%); }
+    .progress-icon.bg-success { background: linear-gradient(135deg, #10b981 0%, #059669 100%); }
+    .progress-icon.bg-info { background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%); }
+    .progress-icon.bg-warning { background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); }
+    .progress-icon.bg-danger { background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%); }
+    .progress-icon.bg-secondary { background: linear-gradient(135deg, #6b7280 0%, #4b5563 100%); }
+    .progress-content h3 { font-size: 1rem; color: var(--gray); margin: 0; font-weight: 600; }
+    .progress-number { font-size: 2.5rem; font-weight: 800; color: var(--dark); line-height: 1; margin: 0.5rem 0; }
+    .progress-label { font-size: 0.875rem; color: var(--gray); margin: 0; }
+    .progress-bar-container { width: 100%; height: 8px; background: var(--gray-lighter); border-radius: 4px; overflow: hidden; margin: 0.5rem 0; }
+    .progress-bar-fill { height: 100%; border-radius: 4px; }
+    .progress-bar-fill.bg-success { background: linear-gradient(90deg, #10b981 0%, #059669 100%); }
+    .charts-section { display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 2rem; }
+    .chart-card { background: white; border-radius: 20px; padding: 2rem; box-shadow: var(--shadow); }
+    .chart-card h2 { font-size: 1.5rem; font-weight: 700; color: var(--dark); margin: 0 0 1.5rem 0; display: flex; align-items: center; gap: 0.75rem; }
+    .chart-card h2 i { color: var(--primary); }
+    .chart-bars { display: flex; flex-direction: column; gap: 1.5rem; }
+    .chart-item { display: flex; align-items: center; gap: 1rem; }
+    .chart-label { display: flex; align-items: center; gap: 0.5rem; min-width: 100px; font-size: 0.9rem; font-weight: 500; color: var(--dark); }
+    .chart-color { width: 16px; height: 16px; border-radius: 4px; display: inline-block; }
+    .chart-color.bg-success { background: #10b981; }
+    .chart-color.bg-primary { background: var(--primary); }
+    .chart-color.bg-secondary { background: #6b7280; }
+    .chart-color.bg-info { background: #3b82f6; }
+    .chart-bar { flex: 1; height: 24px; background: var(--gray-lighter); border-radius: 12px; overflow: hidden; }
+    .chart-fill { height: 100%; border-radius: 12px; }
+    .chart-fill.bg-success-bar { background: linear-gradient(90deg, #10b981 0%, #059669 100%); }
+    .chart-fill.bg-primary-bar { background: linear-gradient(90deg, var(--primary) 0%, var(--secondary) 100%); }
+    .chart-fill.bg-secondary-bar { background: linear-gradient(90deg, #6b7280 0%, #4b5563 100%); }
+    .chart-fill.bg-info-bar { background: linear-gradient(90deg, #3b82f6 0%, #2563eb 100%); }
+    .chart-value { min-width: 60px; text-align: right; font-weight: 600; color: var(--dark); font-size: 0.9rem; }
+    @media (max-width: 768px) { .container-progress { padding: 1rem; } .progress-grid { grid-template-columns: 1fr; } .charts-section { grid-template-columns: 1fr; } }
+    </style>
+</body>
+</html>

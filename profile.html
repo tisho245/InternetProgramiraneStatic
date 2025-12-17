@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Моят профил - Автошкола</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body style="overflow-x: hidden; width: 100%;">
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light border-bottom box-shadow mb-3">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><i class="fas fa-car-side"></i> Автошкола</a>
+                <button class="navbar-toggler" type="button" onclick="toggleNav()"><span class="navbar-toggler-icon"></span></button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between" id="navbarContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="dashboard.html"><i class="fas fa-home"></i> <span>Табло</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="sessions.html"><i class="fas fa-calendar-alt"></i> <span>Часове</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="students.html"><i class="fas fa-users"></i> <span>Курсисти</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="instructors.html"><i class="fas fa-chalkboard-teacher"></i> <span>Инструктори</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="progress.html"><i class="fas fa-chart-line"></i> <span>Прогрес</span></a></li>
+                    </ul>
+                    <ul class="navbar-nav">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle user-dropdown-toggle" href="#" onclick="toggleDropdown(event)">
+                                <i class="fas fa-user-circle"></i> <span class="user-greeting">Здравей, Админ!</span>
+                            </a>
+                            <ul class="user-dropdown-menu" id="userDropdown">
+                                <li class="dropdown-header"><div class="dropdown-user-info"><strong>Администратор</strong><small>admin@avtoshkola.bg</small></div></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="profile.html"><i class="fas fa-user"></i> Моят профил</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="index.html"><i class="fas fa-sign-out-alt"></i> Изход</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main role="main">
+        <section class="page-header-modern">
+            <div class="container">
+                <h1 class="page-title">Моят профил</h1>
+                <p class="page-subtitle">Лична информация и настройки</p>
+            </div>
+        </section>
+
+        <section class="profile-section">
+            <div class="container-profile">
+                <div class="profile-card">
+                    <div class="profile-header">
+                        <div class="profile-avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="profile-info">
+                            <h2>Администратор Админов</h2>
+                            <p class="profile-email">admin@avtoshkola.bg</p>
+                            <div class="profile-roles">
+                                <span class="badge bg-primary">Admin</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="profile-body">
+                        <div class="profile-actions">
+                            <button class="btn-modern btn-primary-modern" onclick="alert('В статичния сайт това е демонстрация')">
+                                <i class="fas fa-edit"></i>
+                                <span>Редактирай профил</span>
+                            </button>
+                        </div>
+                        
+                        <div class="profile-grid">
+                            <div class="info-card">
+                                <h3><i class="fas fa-user"></i> Лична информация</h3>
+                                <div class="info-item">
+                                    <label>Име:</label>
+                                    <span>Администратор</span>
+                                </div>
+                                <div class="info-item">
+                                    <label>Фамилия:</label>
+                                    <span>Админов</span>
+                                </div>
+                                <div class="info-item">
+                                    <label>Имейл:</label>
+                                    <span>admin@avtoshkola.bg</span>
+                                </div>
+                                <div class="info-item">
+                                    <label>Телефон:</label>
+                                    <span>+359 888 000 000</span>
+                                </div>
+                            </div>
+
+                            <div class="info-card">
+                                <h3><i class="fas fa-shield-alt"></i> Информация за акаунта</h3>
+                                <div class="info-item">
+                                    <label>Роля:</label>
+                                    <span class="badge bg-primary">Администратор</span>
+                                </div>
+                                <div class="info-item">
+                                    <label>Статус:</label>
+                                    <span class="badge bg-success">Активен</span>
+                                </div>
+                                <div class="info-item">
+                                    <label>Регистриран:</label>
+                                    <span>01.01.2024</span>
+                                </div>
+                                <div class="info-item">
+                                    <label>Последен вход:</label>
+                                    <span>17.12.2025</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="profile-security">
+                            <h3><i class="fas fa-lock"></i> Сигурност</h3>
+                            <div class="security-actions">
+                                <button class="btn-modern btn-secondary-modern" onclick="alert('В статичния сайт това е демонстрация')">
+                                    <i class="fas fa-key"></i>
+                                    <span>Смяна на парола</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            <div class="row" style="display: flex; justify-content: space-between; align-items: center;">
+                <div style="flex: 1;">&copy; 2025 - Автошкола</div>
+                <div style="flex: 1; text-align: right;"><a href="privacy.html">Политика за поверителност</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <style>
+    .container-profile { max-width: 1000px; margin: 0 auto; padding: 2rem; }
+    .profile-section { padding: 2rem; background: var(--gray-lighter); }
+    .profile-card { background: white; border-radius: 20px; box-shadow: var(--shadow); overflow: hidden; }
+    .profile-header { background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%); color: white; padding: 3rem; display: flex; align-items: center; gap: 2rem; }
+    .profile-avatar { font-size: 5rem; opacity: 0.9; }
+    .profile-info h2 { margin: 0 0 0.5rem 0; font-size: 2rem; font-weight: 700; }
+    .profile-email { margin: 0 0 1rem 0; opacity: 0.9; font-size: 1.1rem; }
+    .profile-roles { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .profile-body { padding: 2rem; }
+    .profile-actions { margin-bottom: 2rem; display: flex; justify-content: flex-end; }
+    .profile-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 2rem; }
+    .info-card { background: var(--gray-lighter); border-radius: 12px; padding: 1.5rem; }
+    .info-card h3 { margin: 0 0 1.5rem 0; color: var(--primary); font-size: 1.25rem; display: flex; align-items: center; gap: 0.5rem; }
+    .info-item { margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: center; padding-bottom: 0.75rem; border-bottom: 1px solid var(--gray-light); }
+    .info-item:last-child { border-bottom: none; margin-bottom: 0; }
+    .info-item label { font-weight: 600; color: var(--gray); margin-right: 1rem; }
+    .info-item span { color: var(--dark); text-align: right; }
+    .profile-security { background: var(--gray-lighter); border-radius: 12px; padding: 1.5rem; }
+    .profile-security h3 { margin: 0 0 1.5rem 0; color: var(--primary); font-size: 1.25rem; display: flex; align-items: center; gap: 0.5rem; }
+    .security-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+    @media (max-width: 768px) { .container-profile { padding: 1rem; } .profile-header { padding: 2rem; flex-direction: column; text-align: center; } .profile-actions { justify-content: center; } .profile-grid { grid-template-columns: 1fr; } }
+    </style>
+</body>
+</html>

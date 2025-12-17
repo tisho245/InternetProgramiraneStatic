@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Контакти - Автошкола</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body style="overflow-x: hidden; width: 100%;">
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light border-bottom box-shadow mb-3">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-car-side"></i> Автошкола
+                </a>
+                <button class="navbar-toggler" type="button" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Превключване на навигация">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between" style="overflow: visible;">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">
+                                <i class="fas fa-home"></i> <span>Начало</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">
+                                <i class="fas fa-info-circle"></i> <span>За нас</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="services.html">
+                                <i class="fas fa-concierge-bell"></i> <span>Услуги</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact.html">
+                                <i class="fas fa-address-card"></i> <span>Контакти</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="privacy.html">
+                                <i class="fas fa-shield-alt"></i> <span>Поверителност</span>
+                            </a>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="register.html">
+                                <i class="fas fa-user-plus"></i> Регистрация
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="login.html">
+                                <i class="fas fa-sign-in-alt"></i> Вход
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main role="main">
+        <section class="page-header-modern">
+            <div class="container">
+                <h1 class="page-title">Свържете се с нас</h1>
+                <p class="page-subtitle">Ние сме тук да ви помогнем</p>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="container-contact">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>Контактна информация</h2>
+                        <p class="contact-intro">
+                            Не се колебайте да се свържете с нас за всякакви въпроси относно нашите курсове, 
+                            услуги или регистрация.
+                        </p>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Адрес</h3>
+                                <p>бул. Витоша 123<br>София 1000, България</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Телефон</h3>
+                                <p>+359 2 123 4567<br>+359 888 123 456</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Имейл</h3>
+                                <p>info@avtoshkola.bg<br>registraciq@avtoshkola.bg</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Работно време</h3>
+                                <p>Понеделник - Петък: 08:00 - 18:00<br>Събота: 09:00 - 14:00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <h2>Изпратете ни съобщение</h2>
+                        <form class="contact-form" onsubmit="handleContactSubmit(event)">
+                            <div class="form-group-modern">
+                                <label for="name">Име *</label>
+                                <input type="text" id="name" name="name" class="form-control" required>
+                            </div>
+                            <div class="form-group-modern">
+                                <label for="email">Имейл *</label>
+                                <input type="email" id="email" name="email" class="form-control" required>
+                            </div>
+                            <div class="form-group-modern">
+                                <label for="phone">Телефон</label>
+                                <input type="tel" id="phone" name="phone" class="form-control">
+                            </div>
+                            <div class="form-group-modern">
+                                <label for="subject">Тема *</label>
+                                <input type="text" id="subject" name="subject" class="form-control" required>
+                            </div>
+                            <div class="form-group-modern">
+                                <label for="message">Съобщение *</label>
+                                <textarea id="message" name="message" rows="5" class="form-control" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-modern btn-primary-modern">
+                                <span>Изпрати съобщение</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            <div class="row" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;">
+                <div class="col-md-6 text-md-start text-center" style="flex: 1; min-width: 200px;">
+                    &copy; 2025 - Автошкола - Управление на автошкола
+                </div>
+                <div class="col-md-6 text-md-end text-center" style="flex: 1; min-width: 200px;">
+                    <a href="privacy.html">Политика за поверителност</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        function handleContactSubmit(event) {
+            event.preventDefault();
+            alert('Благодарим ви за съобщението! Ще се свържем с вас скоро.');
+            event.target.reset();
+        }
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Детайли за курсист - Автошкола</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body style="overflow-x: hidden; width: 100%;">
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light border-bottom box-shadow mb-3">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><i class="fas fa-car-side"></i> Автошкола</a>
+                <button class="navbar-toggler" type="button" onclick="toggleNav()"><span class="navbar-toggler-icon"></span></button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between" id="navbarContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="dashboard.html"><i class="fas fa-home"></i> <span>Табло</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="sessions.html"><i class="fas fa-calendar-alt"></i> <span>Часове</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="students.html"><i class="fas fa-users"></i> <span>Курсисти</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="instructors.html"><i class="fas fa-chalkboard-teacher"></i> <span>Инструктори</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="progress.html"><i class="fas fa-chart-line"></i> <span>Прогрес</span></a></li>
+                    </ul>
+                    <ul class="navbar-nav">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle user-dropdown-toggle" href="#" onclick="toggleDropdown(event)">
+                                <i class="fas fa-user-circle"></i> <span class="user-greeting">Здравей, Админ!</span>
+                            </a>
+                            <ul class="user-dropdown-menu" id="userDropdown">
+                                <li class="dropdown-header"><div class="dropdown-user-info"><strong>Администратор</strong><small>admin@avtoshkola.bg</small></div></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="profile.html"><i class="fas fa-user"></i> Моят профил</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="index.html"><i class="fas fa-sign-out-alt"></i> Изход</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main role="main">
+        <section class="page-header-modern">
+            <div class="container">
+                <h1 class="page-title">Детайли за курсист</h1>
+                <p class="page-subtitle">Информация за Иван Петров</p>
+            </div>
+        </section>
+
+        <section class="details-section">
+            <div class="container-details">
+                <div class="details-card">
+                    <div class="details-header">
+                        <div class="details-avatar">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <div class="details-title">
+                            <h2>Иван Петров</h2>
+                            <span class="badge bg-primary">Категория B</span>
+                            <span class="badge bg-success">Активен</span>
+                        </div>
+                    </div>
+                    <div class="details-body">
+                        <div class="details-grid">
+                            <div class="detail-card">
+                                <h3><i class="fas fa-user"></i> Лична информация</h3>
+                                <div class="detail-item"><label>Име:</label><span>Иван</span></div>
+                                <div class="detail-item"><label>Фамилия:</label><span>Петров</span></div>
+                                <div class="detail-item"><label>ЕГН:</label><span>9501151234</span></div>
+                                <div class="detail-item"><label>Имейл:</label><span>ivan.petrov@email.com</span></div>
+                                <div class="detail-item"><label>Телефон:</label><span>+359 888 123 456</span></div>
+                                <div class="detail-item"><label>Адрес:</label><span>ул. Витоша 15, София</span></div>
+                            </div>
+                            <div class="detail-card">
+                                <h3><i class="fas fa-graduation-cap"></i> Обучение</h3>
+                                <div class="detail-item"><label>Категория:</label><span class="badge bg-primary">B</span></div>
+                                <div class="detail-item"><label>Регистрация:</label><span>01.11.2025</span></div>
+                                <div class="detail-item"><label>Инструктор:</label><span>Георги Димитров</span></div>
+                                <div class="detail-item"><label>Статус:</label><span class="badge bg-success">Активен</span></div>
+                            </div>
+                        </div>
+
+                        <div class="progress-section-detail">
+                            <h3><i class="fas fa-chart-line"></i> Прогрес</h3>
+                            <div class="progress-stats">
+                                <div class="progress-stat">
+                                    <div class="progress-stat-header">
+                                        <span>Теоретични часове</span>
+                                        <span>32 / 40</span>
+                                    </div>
+                                    <div class="progress-bar-detail">
+                                        <div class="progress-fill" style="width: 80%"></div>
+                                    </div>
+                                    <span class="progress-percent">80%</span>
+                                </div>
+                                <div class="progress-stat">
+                                    <div class="progress-stat-header">
+                                        <span>Практически часове</span>
+                                        <span>24 / 30</span>
+                                    </div>
+                                    <div class="progress-bar-detail">
+                                        <div class="progress-fill bg-success" style="width: 80%"></div>
+                                    </div>
+                                    <span class="progress-percent">80%</span>
+                                </div>
+                                <div class="progress-stat">
+                                    <div class="progress-stat-header">
+                                        <span>Общ прогрес</span>
+                                        <span>56 / 70</span>
+                                    </div>
+                                    <div class="progress-bar-detail">
+                                        <div class="progress-fill bg-info" style="width: 80%"></div>
+                                    </div>
+                                    <span class="progress-percent">80%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="recent-sessions">
+                            <h3><i class="fas fa-history"></i> Последни часове</h3>
+                            <div class="sessions-list">
+                                <div class="session-item">
+                                    <div class="session-icon"><i class="fas fa-car"></i></div>
+                                    <div class="session-info">
+                                        <strong>Практика</strong>
+                                        <span>17.12.2025, 10:00 - 2 часа</span>
+                                    </div>
+                                    <span class="badge bg-success">Завършен</span>
+                                </div>
+                                <div class="session-item">
+                                    <div class="session-icon session-icon-theory"><i class="fas fa-book"></i></div>
+                                    <div class="session-info">
+                                        <strong>Теория</strong>
+                                        <span>15.12.2025, 14:00 - 3 часа</span>
+                                    </div>
+                                    <span class="badge bg-success">Завършен</span>
+                                </div>
+                                <div class="session-item">
+                                    <div class="session-icon"><i class="fas fa-car"></i></div>
+                                    <div class="session-info">
+                                        <strong>Практика</strong>
+                                        <span>19.12.2025, 09:00 - 2 часа</span>
+                                    </div>
+                                    <span class="badge bg-primary">Планиран</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="details-footer">
+                        <a href="students.html" class="btn-modern btn-secondary-modern">
+                            <i class="fas fa-arrow-left"></i> <span>Назад</span>
+                        </a>
+                        <button class="btn-modern btn-primary-modern" onclick="alert('В статичния сайт това е демонстрация')">
+                            <i class="fas fa-edit"></i> <span>Редактирай</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            <div class="row" style="display: flex; justify-content: space-between; align-items: center;">
+                <div style="flex: 1;">&copy; 2025 - Автошкола</div>
+                <div style="flex: 1; text-align: right;"><a href="privacy.html">Политика за поверителност</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <style>
+    .container-details { max-width: 1000px; margin: 0 auto; padding: 2rem; }
+    .details-section { padding: 2rem; background: var(--gray-lighter); }
+    .details-card { background: white; border-radius: 20px; box-shadow: var(--shadow); overflow: hidden; }
+    .details-header { background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%); color: white; padding: 2rem; display: flex; align-items: center; gap: 1.5rem; }
+    .details-avatar { width: 80px; height: 80px; background: rgba(255,255,255,0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; }
+    .details-title h2 { margin: 0 0 0.5rem 0; font-size: 1.75rem; font-weight: 700; }
+    .details-title .badge { margin-right: 0.5rem; }
+    .details-body { padding: 2rem; }
+    .details-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 2rem; }
+    .detail-card { background: var(--gray-lighter); border-radius: 12px; padding: 1.5rem; }
+    .detail-card h3 { margin: 0 0 1.5rem 0; color: var(--primary); font-size: 1.25rem; display: flex; align-items: center; gap: 0.5rem; }
+    .detail-item { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 0; border-bottom: 1px solid var(--gray-light); }
+    .detail-item:last-child { border-bottom: none; }
+    .detail-item label { font-weight: 600; color: var(--gray); }
+    .detail-item span { color: var(--dark); }
+    .progress-section-detail { background: var(--gray-lighter); border-radius: 12px; padding: 1.5rem; margin-bottom: 2rem; }
+    .progress-section-detail h3 { margin: 0 0 1.5rem 0; color: var(--primary); font-size: 1.25rem; display: flex; align-items: center; gap: 0.5rem; }
+    .progress-stats { display: flex; flex-direction: column; gap: 1.5rem; }
+    .progress-stat { display: flex; flex-direction: column; gap: 0.5rem; }
+    .progress-stat-header { display: flex; justify-content: space-between; font-size: 0.9rem; color: var(--dark); }
+    .progress-bar-detail { height: 10px; background: var(--gray-light); border-radius: 5px; overflow: hidden; }
+    .progress-fill { height: 100%; background: linear-gradient(90deg, var(--primary) 0%, var(--secondary) 100%); border-radius: 5px; }
+    .progress-fill.bg-success { background: linear-gradient(90deg, #10b981 0%, #059669 100%); }
+    .progress-fill.bg-info { background: linear-gradient(90deg, #3b82f6 0%, #2563eb 100%); }
+    .progress-percent { font-size: 0.85rem; color: var(--primary); font-weight: 600; text-align: right; }
+    .recent-sessions { background: var(--gray-lighter); border-radius: 12px; padding: 1.5rem; }
+    .recent-sessions h3 { margin: 0 0 1.5rem 0; color: var(--primary); font-size: 1.25rem; display: flex; align-items: center; gap: 0.5rem; }
+    .sessions-list { display: flex; flex-direction: column; gap: 1rem; }
+    .session-item { display: flex; align-items: center; gap: 1rem; padding: 1rem; background: white; border-radius: 10px; }
+    .session-icon { width: 45px; height: 45px; border-radius: 10px; background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: white; display: flex; align-items: center; justify-content: center; font-size: 1.25rem; flex-shrink: 0; }
+    .session-icon-theory { background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%); }
+    .session-info { flex: 1; }
+    .session-info strong { display: block; color: var(--dark); margin-bottom: 0.25rem; }
+    .session-info span { font-size: 0.85rem; color: var(--gray); }
+    .details-footer { padding: 1.5rem 2rem; background: var(--gray-lighter); display: flex; justify-content: space-between; gap: 1rem; }
+    @media (max-width: 768px) { .container-details { padding: 1rem; } .details-header { flex-direction: column; text-align: center; } .details-grid { grid-template-columns: 1fr; } .details-footer { flex-direction: column; } .details-footer .btn-modern { width: 100%; justify-content: center; } }
+    </style>
+</body>
+</html>

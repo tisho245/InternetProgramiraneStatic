@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Съобщения - Автошкола</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body style="overflow-x: hidden; width: 100%;">
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light border-bottom box-shadow mb-3">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><i class="fas fa-car-side"></i> Автошкола</a>
+                <button class="navbar-toggler" type="button" onclick="toggleNav()"><span class="navbar-toggler-icon"></span></button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between" id="navbarContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="dashboard.html"><i class="fas fa-home"></i> <span>Табло</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="sessions.html"><i class="fas fa-calendar-alt"></i> <span>Часове</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="students.html"><i class="fas fa-users"></i> <span>Курсисти</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="instructors.html"><i class="fas fa-chalkboard-teacher"></i> <span>Инструктори</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="progress.html"><i class="fas fa-chart-line"></i> <span>Прогрес</span></a></li>
+                    </ul>
+                    <ul class="navbar-nav">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle user-dropdown-toggle" href="#" onclick="toggleDropdown(event)">
+                                <i class="fas fa-user-circle"></i> <span class="user-greeting">Здравей, Админ!</span>
+                            </a>
+                            <ul class="user-dropdown-menu" id="userDropdown">
+                                <li class="dropdown-header"><div class="dropdown-user-info"><strong>Администратор</strong><small>admin@avtoshkola.bg</small></div></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="profile.html"><i class="fas fa-user"></i> Моят профил</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="index.html"><i class="fas fa-sign-out-alt"></i> Изход</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main role="main">
+        <section class="page-header-modern">
+            <div class="container">
+                <h1 class="page-title">Съобщения</h1>
+                <p class="page-subtitle"><span class="badge bg-danger">2 непрочетени</span></p>
+            </div>
+        </section>
+
+        <section class="messages-section">
+            <div class="container-messages">
+                <div class="messages-list">
+                    <!-- Message 1 - Unread -->
+                    <div class="message-card unread">
+                        <div class="message-header">
+                            <div class="message-info">
+                                <h3 class="message-subject">Въпрос относно регистрация</h3>
+                                <div class="message-meta">
+                                    <span class="message-name"><i class="fas fa-user"></i> Петър Георгиев</span>
+                                    <span class="message-email"><i class="fas fa-envelope"></i> petar.georgiev@email.com</span>
+                                    <span class="message-phone"><i class="fas fa-phone"></i> +359 888 123 456</span>
+                                    <span class="message-date"><i class="fas fa-clock"></i> 17.12.2025 09:30</span>
+                                </div>
+                            </div>
+                            <div class="message-actions">
+                                <button class="btn-action btn-mark-read" title="Маркирай като прочетено"><i class="fas fa-check"></i></button>
+                                <button class="btn-action btn-delete" title="Изтрий"><i class="fas fa-trash"></i></button>
+                            </div>
+                        </div>
+                        <div class="message-body">
+                            <p>Здравейте, бих искал да се запиша за курс за категория B. Моля, свържете се с мен за повече информация относно цените и графика. Благодаря!</p>
+                        </div>
+                    </div>
+
+                    <!-- Message 2 - Unread -->
+                    <div class="message-card unread">
+                        <div class="message-header">
+                            <div class="message-info">
+                                <h3 class="message-subject">Промяна на час</h3>
+                                <div class="message-meta">
+                                    <span class="message-name"><i class="fas fa-user"></i> Мария Димитрова</span>
+                                    <span class="message-email"><i class="fas fa-envelope"></i> maria.dimitrova@email.com</span>
+                                    <span class="message-date"><i class="fas fa-clock"></i> 16.12.2025 15:45</span>
+                                </div>
+                            </div>
+                            <div class="message-actions">
+                                <button class="btn-action btn-mark-read" title="Маркирай като прочетено"><i class="fas fa-check"></i></button>
+                                <button class="btn-action btn-delete" title="Изтрий"><i class="fas fa-trash"></i></button>
+                            </div>
+                        </div>
+                        <div class="message-body">
+                            <p>Здравейте, искам да попитам дали е възможно да преместя часа си от петък на събота сутринта? Имам неотложна среща. Моля за съдействие.</p>
+                        </div>
+                    </div>
+
+                    <!-- Message 3 - Read -->
+                    <div class="message-card read">
+                        <div class="message-header">
+                            <div class="message-info">
+                                <h3 class="message-subject">Благодарност</h3>
+                                <div class="message-meta">
+                                    <span class="message-name"><i class="fas fa-user"></i> Иван Стоянов</span>
+                                    <span class="message-email"><i class="fas fa-envelope"></i> ivan.stoyanov@email.com</span>
+                                    <span class="message-date"><i class="fas fa-clock"></i> 15.12.2025 10:20</span>
+                                </div>
+                            </div>
+                            <div class="message-actions">
+                                <button class="btn-action btn-delete" title="Изтрий"><i class="fas fa-trash"></i></button>
+                            </div>
+                        </div>
+                        <div class="message-body">
+                            <p>Здравейте! Искам да изкажа своята благодарност към инструктор Георги Димитров. Благодарение на неговото търпение и професионализъм, успях да взема изпита от първия път!</p>
+                        </div>
+                        <div class="message-footer">
+                            <small>Прочетено на: 15.12.2025 11:30</small>
+                        </div>
+                    </div>
+
+                    <!-- Message 4 - Read -->
+                    <div class="message-card read">
+                        <div class="message-header">
+                            <div class="message-info">
+                                <h3 class="message-subject">Въпрос за категория C</h3>
+                                <div class="message-meta">
+                                    <span class="message-name"><i class="fas fa-user"></i> Николай Петров</span>
+                                    <span class="message-email"><i class="fas fa-envelope"></i> nikolay.petrov@email.com</span>
+                                    <span class="message-phone"><i class="fas fa-phone"></i> +359 899 987 654</span>
+                                    <span class="message-date"><i class="fas fa-clock"></i> 14.12.2025 08:15</span>
+                                </div>
+                            </div>
+                            <div class="message-actions">
+                                <button class="btn-action btn-delete" title="Изтрий"><i class="fas fa-trash"></i></button>
+                            </div>
+                        </div>
+                        <div class="message-body">
+                            <p>Добър ден, интересувам се от курс за категория C. Имам вече шофьорска книжка категория B от 5 години. Моля за информация относно изискванията и цената.</p>
+                        </div>
+                        <div class="message-footer">
+                            <small>Прочетено на: 14.12.2025 09:00</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            <div class="row" style="display: flex; justify-content: space-between; align-items: center;">
+                <div style="flex: 1;">&copy; 2025 - Автошкола</div>
+                <div style="flex: 1; text-align: right;"><a href="privacy.html">Политика за поверителност</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <style>
+    .container-messages { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+    .messages-section { padding: 2rem; background: var(--gray-lighter); }
+    .messages-list { display: flex; flex-direction: column; gap: 1.5rem; }
+    .message-card { background: white; border-radius: 15px; box-shadow: var(--shadow); padding: 1.5rem; transition: all 0.3s ease; border-left: 4px solid transparent; }
+    .message-card.unread { border-left-color: var(--primary); background: linear-gradient(to right, rgba(99, 102, 241, 0.05), white); }
+    .message-card.read { opacity: 0.8; }
+    .message-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+    .message-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; gap: 1rem; }
+    .message-info { flex: 1; }
+    .message-subject { font-size: 1.25rem; font-weight: 700; color: var(--dark); margin: 0 0 0.5rem 0; }
+    .message-meta { display: flex; flex-wrap: wrap; gap: 1rem; font-size: 0.875rem; color: var(--gray); }
+    .message-meta span { display: flex; align-items: center; gap: 0.25rem; }
+    .message-meta i { color: var(--primary); }
+    .message-actions { display: flex; gap: 0.5rem; }
+    .btn-action { background: none; border: none; padding: 0.5rem; cursor: pointer; border-radius: 8px; transition: all 0.2s ease; color: var(--gray); }
+    .btn-action:hover { background: var(--gray-lighter); transform: scale(1.1); }
+    .btn-mark-read:hover { color: var(--success); }
+    .btn-delete:hover { color: var(--danger); }
+    .message-body { padding: 1rem 0; border-top: 1px solid var(--gray-lighter); border-bottom: 1px solid var(--gray-lighter); margin: 1rem 0; }
+    .message-body p { margin: 0; line-height: 1.6; color: var(--dark); }
+    .message-footer { margin-top: 0.5rem; text-align: right; }
+    .message-footer small { color: var(--gray); }
+    @media (max-width: 768px) { .container-messages { padding: 1rem; } .message-header { flex-direction: column; } .message-meta { flex-direction: column; gap: 0.5rem; } .message-actions { align-self: flex-end; } }
+    </style>
+</body>
+</html>

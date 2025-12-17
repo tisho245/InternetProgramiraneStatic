@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Часове - Автошкола</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body style="overflow-x: hidden; width: 100%;">
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light border-bottom box-shadow mb-3">
+            <div class="container">
+                <a class="navbar-brand" href="index.html"><i class="fas fa-car-side"></i> Автошкола</a>
+                <button class="navbar-toggler" type="button" onclick="toggleNav()"><span class="navbar-toggler-icon"></span></button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between" id="navbarContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="dashboard.html"><i class="fas fa-home"></i> <span>Табло</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="sessions.html"><i class="fas fa-calendar-alt"></i> <span>Часове</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="students.html"><i class="fas fa-users"></i> <span>Курсисти</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="instructors.html"><i class="fas fa-chalkboard-teacher"></i> <span>Инструктори</span></a></li>
+                        <li class="nav-item"><a class="nav-link" href="progress.html"><i class="fas fa-chart-line"></i> <span>Прогрес</span></a></li>
+                    </ul>
+                    <ul class="navbar-nav">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle user-dropdown-toggle" href="#" onclick="toggleDropdown(event)">
+                                <i class="fas fa-user-circle"></i> <span class="user-greeting">Здравей, Админ!</span>
+                            </a>
+                            <ul class="user-dropdown-menu" id="userDropdown">
+                                <li class="dropdown-header"><div class="dropdown-user-info"><strong>Администратор</strong><small>admin@avtoshkola.bg</small></div></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="profile.html"><i class="fas fa-user"></i> Моят профил</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="index.html"><i class="fas fa-sign-out-alt"></i> Изход</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main role="main">
+        <section class="page-header-modern">
+            <div class="container">
+                <h1 class="page-title">Часове</h1>
+                <p class="page-subtitle">Планирани и изпълнени часове</p>
+            </div>
+        </section>
+
+        <section class="sessions-section">
+            <div class="container-sessions">
+                <div class="section-actions">
+                    <button class="btn-modern btn-primary-modern" onclick="alert('В статичния сайт това е демонстрация')">
+                        <i class="fas fa-plus"></i><span>Планирай час</span>
+                    </button>
+                </div>
+
+                <div class="sessions-grid">
+                    <!-- Session 1 -->
+                    <div class="session-card">
+                        <div class="session-header">
+                            <div class="session-type-icon"><i class="fas fa-car"></i></div>
+                            <div class="session-info-header">
+                                <h3>Практика</h3>
+                                <p class="session-date">17.12.2025, 10:00</p>
+                            </div>
+                        </div>
+                        <div class="session-body">
+                            <div class="session-detail"><i class="fas fa-user"></i><span>Курсист: Иван Петров</span></div>
+                            <div class="session-detail"><i class="fas fa-chalkboard-teacher"></i><span>Инструктор: Георги Димитров</span></div>
+                            <div class="session-detail"><i class="fas fa-clock"></i><span>Продължителност: 2 часа</span></div>
+                            <div class="session-detail"><i class="fas fa-tag"></i><span>Категория: B</span></div>
+                            <div class="session-detail"><i class="fas fa-dollar-sign"></i><span>Цена: 60.00 лв.</span></div>
+                        </div>
+                        <div class="session-footer">
+                            <div class="session-status"><span class="badge bg-success">Завършен</span></div>
+                            <div class="session-actions">
+                                <button class="btn btn-sm btn-info"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Session 2 -->
+                    <div class="session-card">
+                        <div class="session-header session-header-theory">
+                            <div class="session-type-icon"><i class="fas fa-book"></i></div>
+                            <div class="session-info-header">
+                                <h3>Теория</h3>
+                                <p class="session-date">17.12.2025, 14:00</p>
+                            </div>
+                        </div>
+                        <div class="session-body">
+                            <div class="session-detail"><i class="fas fa-users"></i><span>Курсисти: Мария Иванова, Петя Георгиева, Елена Димитрова</span></div>
+                            <div class="session-detail"><i class="fas fa-chalkboard-teacher"></i><span>Инструктор: Петър Стоянов</span></div>
+                            <div class="session-detail"><i class="fas fa-clock"></i><span>Продължителност: 3 часа</span></div>
+                            <div class="session-detail"><i class="fas fa-tag"></i><span>Категория: B</span></div>
+                        </div>
+                        <div class="session-footer">
+                            <div class="session-status"><span class="badge bg-primary">Планиран</span></div>
+                            <div class="session-actions">
+                                <button class="btn btn-sm btn-info"><i class="fas fa-eye"></i></button>
+                                <button class="btn btn-sm btn-warning"><i class="fas fa-times"></i> Отмени</button>
+                                <button class="btn btn-sm btn-success"><i class="fas fa-check"></i> Завърши</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Session 3 -->
+                    <div class="session-card">
+                        <div class="session-header">
+                            <div class="session-type-icon"><i class="fas fa-car"></i></div>
+                            <div class="session-info-header">
+                                <h3>Практика</h3>
+                                <p class="session-date">18.12.2025, 09:00</p>
+                            </div>
+                        </div>
+                        <div class="session-body">
+                            <div class="session-detail"><i class="fas fa-user"></i><span>Курсист: Петя Георгиева</span></div>
+                            <div class="session-detail"><i class="fas fa-chalkboard-teacher"></i><span>Инструктор: Георги Димитров</span></div>
+                            <div class="session-detail"><i class="fas fa-clock"></i><span>Продължителност: 2 часа</span></div>
+                            <div class="session-detail"><i class="fas fa-tag"></i><span>Категория: B</span></div>
+                            <div class="session-detail"><i class="fas fa-dollar-sign"></i><span>Цена: 60.00 лв.</span></div>
+                        </div>
+                        <div class="session-footer">
+                            <div class="session-status"><span class="badge bg-primary">Планиран</span></div>
+                            <div class="session-actions">
+                                <button class="btn btn-sm btn-info"><i class="fas fa-eye"></i></button>
+                                <button class="btn btn-sm btn-warning"><i class="fas fa-times"></i> Отмени</button>
+                                <button class="btn btn-sm btn-success"><i class="fas fa-check"></i> Завърши</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Session 4 -->
+                    <div class="session-card">
+                        <div class="session-header">
+                            <div class="session-type-icon"><i class="fas fa-car"></i></div>
+                            <div class="session-info-header">
+                                <h3>Практика</h3>
+                                <p class="session-date">18.12.2025, 14:00</p>
+                            </div>
+                        </div>
+                        <div class="session-body">
+                            <div class="session-detail"><i class="fas fa-user"></i><span>Курсист: Георги Николов</span></div>
+                            <div class="session-detail"><i class="fas fa-chalkboard-teacher"></i><span>Инструктор: Димитър Колев</span></div>
+                            <div class="session-detail"><i class="fas fa-clock"></i><span>Продължителност: 2 часа</span></div>
+                            <div class="session-detail"><i class="fas fa-tag"></i><span>Категория: C</span></div>
+                            <div class="session-detail"><i class="fas fa-dollar-sign"></i><span>Цена: 80.00 лв.</span></div>
+                        </div>
+                        <div class="session-footer">
+                            <div class="session-status"><span class="badge bg-primary">Планиран</span></div>
+                            <div class="session-actions">
+                                <button class="btn btn-sm btn-info"><i class="fas fa-eye"></i></button>
+                                <button class="btn btn-sm btn-warning"><i class="fas fa-times"></i> Отмени</button>
+                                <button class="btn btn-sm btn-success"><i class="fas fa-check"></i> Завърши</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Session 5 - Cancelled -->
+                    <div class="session-card">
+                        <div class="session-header session-header-cancelled">
+                            <div class="session-type-icon"><i class="fas fa-car"></i></div>
+                            <div class="session-info-header">
+                                <h3>Практика</h3>
+                                <p class="session-date">16.12.2025, 11:00</p>
+                            </div>
+                        </div>
+                        <div class="session-body">
+                            <div class="session-detail"><i class="fas fa-user"></i><span>Курсист: Стефан Маринов</span></div>
+                            <div class="session-detail"><i class="fas fa-chalkboard-teacher"></i><span>Инструктор: Николай Тодоров</span></div>
+                            <div class="session-detail"><i class="fas fa-clock"></i><span>Продължителност: 1 час</span></div>
+                            <div class="session-detail"><i class="fas fa-tag"></i><span>Категория: A</span></div>
+                        </div>
+                        <div class="session-footer">
+                            <div class="session-status"><span class="badge bg-secondary">Отменен</span></div>
+                            <div class="session-actions">
+                                <button class="btn btn-sm btn-info"><i class="fas fa-eye"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            <div class="row" style="display: flex; justify-content: space-between; align-items: center;">
+                <div style="flex: 1;">&copy; 2025 - Автошкола</div>
+                <div style="flex: 1; text-align: right;"><a href="privacy.html">Политика за поверителност</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <style>
+    .container-sessions { max-width: 1400px; margin: 0 auto; padding: 2rem; }
+    .sessions-section { padding: 2rem; background: var(--gray-lighter); }
+    .section-actions { margin-bottom: 2rem; }
+    .sessions-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 2rem; }
+    .session-card { background: white; border-radius: 20px; box-shadow: var(--shadow); overflow: hidden; transition: transform 0.3s ease; }
+    .session-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+    .session-header { background: linear-gradient(135deg, #10b981 0%, #059669 100%); color: white; padding: 1.5rem; display: flex; align-items: center; gap: 1rem; }
+    .session-header-theory { background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%); }
+    .session-header-cancelled { background: linear-gradient(135deg, #6b7280 0%, #4b5563 100%); }
+    .session-type-icon { width: 50px; height: 50px; background: rgba(255,255,255,0.2); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; flex-shrink: 0; }
+    .session-info-header h3 { margin: 0; font-size: 1.25rem; font-weight: 700; }
+    .session-date { margin: 0.25rem 0 0 0; opacity: 0.9; font-size: 0.9rem; }
+    .session-body { padding: 1.5rem; }
+    .session-detail { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem; color: var(--gray); font-size: 0.9rem; }
+    .session-detail i { color: var(--primary); width: 20px; }
+    .session-footer { padding: 1rem 1.5rem; background: var(--gray-lighter); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.5rem; }
+    .session-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; gap: 0.25rem; padding: 0.375rem 0.75rem; border-radius: 6px; font-size: 0.875rem; font-weight: 500; border: none; cursor: pointer; transition: all 0.2s ease; }
+    .btn-sm { padding: 0.25rem 0.5rem; font-size: 0.8rem; }
+    .btn-info { background: #3b82f6; color: white; }
+    .btn-warning { background: #f59e0b; color: white; }
+    .btn-success { background: #10b981; color: white; }
+    .btn-danger { background: #ef4444; color: white; }
+    .btn:hover { transform: translateY(-1px); opacity: 0.9; }
+    @media (max-width: 768px) { .container-sessions { padding: 1rem; } .sessions-grid { grid-template-columns: 1fr; } .session-footer { flex-direction: column; gap: 1rem; } .session-actions { width: 100%; justify-content: center; } }
+    </style>
+</body>
+</html>

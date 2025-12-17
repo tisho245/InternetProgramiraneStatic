@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Табло - Автошкола</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body style="overflow-x: hidden; width: 100%;">
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light border-bottom box-shadow mb-3">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <i class="fas fa-car-side"></i> Автошкола
+                </a>
+                <button class="navbar-toggler" type="button" onclick="toggleNav()">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between" id="navbarContent">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="dashboard.html">
+                                <i class="fas fa-home"></i> <span>Табло</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="sessions.html">
+                                <i class="fas fa-calendar-alt"></i> <span>Часове</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="students.html">
+                                <i class="fas fa-users"></i> <span>Курсисти</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="instructors.html">
+                                <i class="fas fa-chalkboard-teacher"></i> <span>Инструктори</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="progress.html">
+                                <i class="fas fa-chart-line"></i> <span>Прогрес</span>
+                            </a>
+                        </li>
+                    </ul>
+                    <ul class="navbar-nav">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle user-dropdown-toggle" href="#" onclick="toggleDropdown(event)">
+                                <i class="fas fa-user-circle"></i> 
+                                <span class="user-greeting">Здравей, Админ!</span>
+                            </a>
+                            <ul class="user-dropdown-menu" id="userDropdown">
+                                <li class="dropdown-header">
+                                    <div class="dropdown-user-info">
+                                        <strong>Администратор</strong>
+                                        <small>admin@avtoshkola.bg</small>
+                                    </div>
+                                </li>
+                                <li class="dropdown-header">
+                                    <div class="dropdown-roles">
+                                        <span class="badge bg-primary badge-sm">Admin</span>
+                                    </div>
+                                </li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li>
+                                    <a class="dropdown-item" href="profile.html">
+                                        <i class="fas fa-user"></i> Моят профил
+                                    </a>
+                                </li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li>
+                                    <a class="dropdown-item" href="index.html">
+                                        <i class="fas fa-sign-out-alt"></i> Изход
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main role="main">
+        <section class="page-header-modern">
+            <div class="container">
+                <h1 class="page-title">Табло</h1>
+                <p class="page-subtitle">Добре дошли в системата за управление</p>
+            </div>
+        </section>
+
+        <section class="dashboard-section">
+            <div class="container-dashboard">
+                <!-- Stats Grid -->
+                <div class="dashboard-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon bg-primary">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>Курсисти</h3>
+                            <div class="stat-number">45</div>
+                            <p class="stat-label">38 активни</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon bg-success">
+                            <i class="fas fa-chalkboard-teacher"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>Инструктори</h3>
+                            <div class="stat-number">8</div>
+                            <p class="stat-label">всички активни</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon bg-info">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>Часове днес</h3>
+                            <div class="stat-number">12</div>
+                            <p class="stat-label">планирани</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon bg-warning">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-content">
+                            <h3>Този месец</h3>
+                            <div class="stat-number">156</div>
+                            <p class="stat-label">завършени часа</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="dashboard-actions">
+                    <h2><i class="fas fa-bolt"></i> Бързи действия</h2>
+                    <div class="actions-grid">
+                        <a href="sessions.html" class="action-card">
+                            <div class="action-icon">
+                                <i class="fas fa-plus"></i>
+                            </div>
+                            <span>Нов час</span>
+                        </a>
+                        <a href="students.html" class="action-card">
+                            <div class="action-icon action-icon-green">
+                                <i class="fas fa-user-plus"></i>
+                            </div>
+                            <span>Нов курсист</span>
+                        </a>
+                        <a href="progress.html" class="action-card">
+                            <div class="action-icon action-icon-blue">
+                                <i class="fas fa-chart-bar"></i>
+                            </div>
+                            <span>Статистики</span>
+                        </a>
+                        <a href="messages.html" class="action-card">
+                            <div class="action-icon action-icon-orange">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <span>Съобщения</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Recent Sessions -->
+                <div class="dashboard-recent">
+                    <h2><i class="fas fa-history"></i> Последни часове</h2>
+                    <div class="recent-list">
+                        <div class="recent-item">
+                            <div class="recent-icon">
+                                <i class="fas fa-car"></i>
+                            </div>
+                            <div class="recent-info">
+                                <h4>Практика - Иван Петров</h4>
+                                <p>Инструктор: Георги Димитров</p>
+                            </div>
+                            <div class="recent-time">
+                                <span class="badge bg-success">Завършен</span>
+                                <small>Днес, 10:00</small>
+                            </div>
+                        </div>
+                        <div class="recent-item">
+                            <div class="recent-icon recent-icon-theory">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <div class="recent-info">
+                                <h4>Теория - Група A</h4>
+                                <p>Инструктор: Мария Иванова</p>
+                            </div>
+                            <div class="recent-time">
+                                <span class="badge bg-primary">Планиран</span>
+                                <small>Днес, 14:00</small>
+                            </div>
+                        </div>
+                        <div class="recent-item">
+                            <div class="recent-icon">
+                                <i class="fas fa-car"></i>
+                            </div>
+                            <div class="recent-info">
+                                <h4>Практика - Петя Георгиева</h4>
+                                <p>Инструктор: Стоян Стоянов</p>
+                            </div>
+                            <div class="recent-time">
+                                <span class="badge bg-primary">Планиран</span>
+                                <small>Утре, 09:00</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-top footer text-muted">
+        <div class="container">
+            <div class="row" style="display: flex; justify-content: space-between; align-items: center;">
+                <div style="flex: 1;">
+                    &copy; 2025 - Автошкола - Управление на автошкола
+                </div>
+                <div style="flex: 1; text-align: right;">
+                    <a href="privacy.html">Политика за поверителност</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <style>
+    .container-dashboard {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 2rem;
+    }
+
+    .dashboard-section {
+        padding: 2rem;
+        background: var(--gray-lighter);
+    }
+
+    .dashboard-stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+        margin-bottom: 3rem;
+    }
+
+    .stat-card {
+        background: white;
+        border-radius: 16px;
+        padding: 1.5rem;
+        box-shadow: var(--shadow);
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+        transition: transform 0.3s ease;
+    }
+
+    .stat-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-lg);
+    }
+
+    .stat-icon {
+        width: 70px;
+        height: 70px;
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 1.75rem;
+        flex-shrink: 0;
+    }
+
+    .stat-icon.bg-primary { background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%); }
+    .stat-icon.bg-success { background: linear-gradient(135deg, #10b981 0%, #059669 100%); }
+    .stat-icon.bg-info { background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%); }
+    .stat-icon.bg-warning { background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); }
+
+    .stat-content h3 {
+        font-size: 0.9rem;
+        color: var(--gray);
+        margin: 0 0 0.5rem 0;
+        font-weight: 600;
+    }
+
+    .stat-number {
+        font-size: 2.5rem;
+        font-weight: 800;
+        color: var(--dark);
+        line-height: 1;
+    }
+
+    .stat-label {
+        font-size: 0.85rem;
+        color: var(--gray);
+        margin: 0.25rem 0 0 0;
+    }
+
+    .dashboard-actions, .dashboard-recent {
+        background: white;
+        border-radius: 20px;
+        padding: 2rem;
+        box-shadow: var(--shadow);
+        margin-bottom: 2rem;
+    }
+
+    .dashboard-actions h2, .dashboard-recent h2 {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--dark);
+        margin: 0 0 1.5rem 0;
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+    }
+
+    .dashboard-actions h2 i, .dashboard-recent h2 i {
+        color: var(--primary);
+    }
+
+    .actions-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 1rem;
+    }
+
+    .action-card {
+        background: var(--gray-lighter);
+        border-radius: 12px;
+        padding: 1.5rem;
+        text-align: center;
+        text-decoration: none;
+        color: var(--dark);
+        transition: all 0.3s ease;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.75rem;
+    }
+
+    .action-card:hover {
+        background: var(--primary);
+        color: white;
+        transform: translateY(-3px);
+    }
+
+    .action-card:hover .action-icon {
+        background: white;
+        color: var(--primary);
+    }
+
+    .action-icon {
+        width: 50px;
+        height: 50px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.25rem;
+        transition: all 0.3s ease;
+    }
+
+    .action-icon-green { background: linear-gradient(135deg, #10b981 0%, #059669 100%); }
+    .action-icon-blue { background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%); }
+    .action-icon-orange { background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); }
+
+    .recent-list {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .recent-item {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        padding: 1rem;
+        background: var(--gray-lighter);
+        border-radius: 12px;
+        transition: all 0.2s ease;
+    }
+
+    .recent-item:hover {
+        background: var(--gray-light);
+    }
+
+    .recent-icon {
+        width: 50px;
+        height: 50px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.25rem;
+        flex-shrink: 0;
+    }
+
+    .recent-icon-theory {
+        background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    }
+
+    .recent-info {
+        flex: 1;
+    }
+
+    .recent-info h4 {
+        margin: 0 0 0.25rem 0;
+        font-size: 1rem;
+        font-weight: 600;
+        color: var(--dark);
+    }
+
+    .recent-info p {
+        margin: 0;
+        font-size: 0.875rem;
+        color: var(--gray);
+    }
+
+    .recent-time {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 0.5rem;
+    }
+
+    .recent-time small {
+        color: var(--gray);
+        font-size: 0.8rem;
+    }
+
+    @media (max-width: 768px) {
+        .container-dashboard {
+            padding: 1rem;
+        }
+        
+        .dashboard-section {
+            padding: 1rem;
+        }
+        
+        .dashboard-stats {
+            grid-template-columns: 1fr;
+        }
+        
+        .recent-item {
+            flex-direction: column;
+            text-align: center;
+        }
+        
+        .recent-time {
+            align-items: center;
+        }
+    }
+    </style>
+</body>
+</html>
